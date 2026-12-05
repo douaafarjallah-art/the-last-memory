@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38ce394ef9c268d4085b71519f72d0ac, type: 3}
+  m_Name: Nova_SpriteSet
+  m_EditorClassIdentifier: 
+  idleDown: {fileID: 21300000, guid: f2b161b48e6ea5341ade72fbe81e17cf, type: 3}
+  idleUp: {fileID: 21300000, guid: d927046a05d15a84d925d95f6eb0ae4f, type: 3}
+  idleSide: {fileID: 21300000, guid: 6bbf2e852700d9f42811f354ff28a3a3, type: 3}
+  idleFidget: {fileID: 21300000, guid: 76467216d9579124b9fef991cfebabc9, type: 3}
+  walkDown:
+  - {fileID: 21300000, guid: 38b72868822ee7e46b12be919c7bb717, type: 3}
+  - {fileID: 21300000, guid: 348999d031e19004099f10d17caa0fb6, type: 3}
+  - {fileID: 21300000, guid: 9823ef75b7d264d4aa12a12c8e452087, type: 3}
+  - {fileID: 21300000, guid: 348999d031e19004099f10d17caa0fb6, type: 3}
+  walkUp:
+  - {fileID: 21300000, guid: 8fae6dbe8f2189b43b93ef5cc777a0d2, type: 3}
+  - {fileID: 21300000, guid: 8f12b9ac951ca2f4a95ca32561f49216, type: 3}
+  walkSide:
+  - {fileID: 21300000, guid: d2c3285faf0bc264a864e37c21f0f789, type: 3}
+  - {fileID: 21300000, guid: 4ca231cf064d9ea45ba8647d7263bae6, type: 3}
+  - {fileID: 21300000, guid: c5b43ac45c32b114691da3eff64bab03, type: 3}
+  - {fileID: 21300000, guid: c4b450e7fffaf71459db1c945d4113ce, type: 3}
+  - {fileID: 21300000, guid: e3bb6ec321a7fcb4dbc4c2d3ae5ac67e, type: 3}
+  - {fileID: 21300000, guid: 5395bfe9f2835fd4b815a46b3b6c2104, type: 3}
+  walkFrameDuration: 0.12
+  interact: {fileID: 21300000, guid: 64caa6cdf08864544a0d65c878ed47a9, type: 3}
+  interactionPanel: {fileID: 21300000, guid: 772905a762e4bd34ab6c7f15b7db5c6c, type: 3}
+  interactDuration: 0.35
+  fidgetDelay: 4
+  fidgetPeriod: 3
+  fidgetDuration: 0.6

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Block
+  - Ground
+  - Void
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - Walls
+  - Interactable
+  - Hazard
+  - Pushable
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 831965536
+    locked: 0
+  - name: Ground
+    uniqueID: 1002687663
+    locked: 0
+  - name: Actors
+    uniqueID: 1728736669
+    locked: 0
+  - name: Effects
+    uniqueID: 2138596364
+    locked: 0
+  - name: UI
+    uniqueID: 2023982749
+    locked: 0
+  m_RenderingLayers:
+  - Default

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d336219f32c1c1e499c25cb6f415e52c, type: 3}
+  m_Name: D_Revelation
+  m_EditorClassIdentifier: 
+  lines:
+  - speaker: 0
+    text: "Fragment de m\xE9moire restaur\xE9. Reconstruction du souvenir..."
+  - speaker: 2
+    text: "Un laboratoire plong\xE9 dans le noir. Des \xE9crans partout. Mes mains,
+      sur le clavier."
+  - speaker: 2
+    text: "Le MEMORY CORE s'allume pour la premi\xE8re fois. Sur l'\xE9cran, une
+      signature : NOVA."
+  - speaker: 1
+    text: "C'est moi... C'est moi qui ai cr\xE9\xE9 le MEMORY CORE."
+  - speaker: 1
+    text: "Mais alors... pourquoi ai-je effac\xE9 ma propre m\xE9moire ?"

@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79fb99bf8c47ffe46be0334bc27fbd43, type: 3}
+  m_Name: ObjectsSheetProfile
+  m_EditorClassIdentifier: 
+  sourceTexture: {fileID: 2800000, guid: d49e11fb8a097af449aef0df108f2705, type: 3}
+  outputFolder: Assets/_Project/Art/Sprites/Objects
+  filePrefix: 
+  backgroundTolerance: 40
+  fringeTolerance: 70
+  fringePasses: 1
+  mergeGap: 10
+  minGroupHeight: 20
+  minGroupPixels: 40
+  rowTolerance: 80
+  padding: 2
+  uniformCellSize: 0
+  entries:
+  - name: MemoryFragment
+    pivot: 0
+  - name: AccessCard
+    pivot: 0
+  - name: Virus
+    pivot: 0
+  - name: Drone
+    pivot: 0
+  - name: Switch
+    pivot: 1
+  - name: Generator
+    pivot: 1
+  - name: Console
+    pivot: 1
+  - name: Plant
+    pivot: 1
+  - name: Door
+    pivot: 1
+  - name: LaserGate
+    pivot: 1
+  - name: PushBlock
+    pivot: 1
+  - name: HoloPad
+    pivot: 0
+  - name: RedPillar
+    pivot: 1
+  - name: RedButton
+    pivot: 1
+  - name: ServerBox
+    pivot: 1
+  - name: RecycleBin
+    pivot: 1
+  - name: GlassTube
+    pivot: 1
+  - name: Camera
+    pivot: 0
+  - name: ScreenCircuit
+    pivot: 1
+  - name: FloorTileBlue
+    pivot: 0
+  - name: FloorTileCracked
+    pivot: 0
+  - name: DocumentFile
+    pivot: 0
+  - name: VirusCorrupted
+    pivot: 0
+  - name: HologramNova
+    pivot: 1
+  - name: DialogueBox
+    pivot: 0

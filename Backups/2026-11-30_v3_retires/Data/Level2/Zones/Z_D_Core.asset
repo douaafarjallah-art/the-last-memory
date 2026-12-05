@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 227d78d18332b534c9c29cefd43a4698, type: 3}
+  m_Name: Z_D_Core
+  m_EditorClassIdentifier: 
+  title: CHAMBRE DU MEMORY CORE
+  subtitle: "Fragment 2/3 d\xE9tect\xE9"
+  objective: "R\xE9cup\xE8re le fragment de m\xE9moire."

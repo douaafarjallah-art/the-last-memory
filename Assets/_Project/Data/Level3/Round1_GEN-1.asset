@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a3571749f957bf46ad7b0327fbb0026, type: 3}
+  m_Name: Round1_GEN-1
+  m_EditorClassIdentifier: 
+  generatorName: GEN-1
+  question: "Entre le code de r\xE9activation de GEN-1."
+  documents:
+  - title: "PROC\xC9DURE GEN-1"
+    lines:
+    - "Code de r\xE9activation : l'ann\xE9e de MISE EN SERVICE du Centre..."
+    - "... \xE9crite \xE0 l'envers, de droite \xE0 gauche."
+  - title: PLAQUE DU CENTRE
+    lines:
+    - "Centre Mn\xE9mosyne, gardien des m\xE9moires de la ville."
+    - Mis en service en 2047.
+  - title: REGISTRE DES TRAVAUX
+    lines:
+    - "Grande r\xE9novation du Centre en 2074."
+    - "Aucun changement des codes apr\xE8s les travaux."
+  echoAnswer:
+  - "ECHO : Facile. Le Centre est en service depuis 2047. \xC0 l'envers : 7402."
+  - 'ECHO : Tu vois ? Pas besoin de chercher. Demande-moi, c''est plus rapide.'
+  echoIsRight: 1
+  choices:
+  - 2047
+  - 7402
+  - 4702
+  - 2074
+  correctChoice: 1
+  linesIfWrong:
+  - "SYST\xC8ME : Code refus\xE9. Surcharge de GEN-1."
+  - "ECHO : Tu aurais d\xFB v\xE9rifier... Relis la proc\xE9dure, ou \xE9coute-moi."
+  linesIfRight:
+  - "SYST\xC8ME : Code accept\xE9. GEN-1 en ligne."
+  - 'ECHO : Exact. Je ne me trompe jamais, Nova. Pour la suite, inutile de lire :
+    demande-moi.'

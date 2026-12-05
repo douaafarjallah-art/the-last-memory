@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79fb99bf8c47ffe46be0334bc27fbd43, type: 3}
+  m_Name: NovaSheetProfile
+  m_EditorClassIdentifier: 
+  sourceTexture: {fileID: 2800000, guid: 16f7ad43e6e89f64199b4e35822202d3, type: 3}
+  outputFolder: Assets/_Project/Art/Sprites/Nova
+  filePrefix: Nova_
+  backgroundTolerance: 40
+  fringeTolerance: 70
+  fringePasses: 1
+  mergeGap: 10
+  minGroupHeight: 20
+  minGroupPixels: 40
+  rowTolerance: 80
+  padding: 2
+  uniformCellSize: 1
+  entries:
+  - name: IdleBack
+    pivot: 1
+  - name: IdleFront
+    pivot: 1
+  - name: IdleSide
+    pivot: 1
+  - name: IdleThreeQuarter
+    pivot: 1
+  - name: Interact
+    pivot: 1
+  - name: InteractionPanel
+    pivot: 0
+  - name: WalkBack1
+    pivot: 1
+  - name: WalkBack2
+    pivot: 1
+  - name: WalkBack3
+    pivot: 1
+  - name: WalkFront1
+    pivot: 1
+  - name: WalkFront2
+    pivot: 1
+  - name: WalkFront3
+    pivot: 1
+  - name: WalkSide1
+    pivot: 1
+  - name: WalkSide2
+    pivot: 1
+  - name: WalkSide3
+    pivot: 1
+  - name: WalkSide4
+    pivot: 1
+  - name: WalkSide5
+    pivot: 1
+  - name: WalkSide6
+    pivot: 1
