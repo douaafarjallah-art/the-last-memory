@@ -1,11 +1,10 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-DOUAA" at "2026-12-03T16:51:55.8036109Z"
 Built from '6000.0/staging' branch; Version is '6000.0.85f1 (ee7790f1426a) revision 15628176'; Using compiler version '193933523'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 8078 MB
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 8078 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-03T16:51:55Z
+Date: 2026-12-05T20:33:33Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.0.85f1\Editor\Unity.exe
@@ -19,9 +18,9 @@ C:/Users/DOUAA/Desktop/douaa_ingenierie/The-LAst-Memory
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-49603
+55005
 -parentPid
-31644
+21360
 -analyticsCloudUserId
 11270449969453
 -analyticsLocalProjectId
@@ -80,31 +79,32 @@ C:/Users/DOUAA/Desktop/douaa_ingenierie/The-LAst-Memory
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [23324]  Target information:
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-DOUAA" at "2026-12-05T20:33:33.1571827Z"
+Player connection [15432]  Target information:
 
-Player connection [23324]  * "[IP] 192.168.142.1 [Port] 0 [Flags] 2 [Guid] 2375700993 [EditorId] 2375700993 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-EB35I2U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [15432]  * "[IP] 192.168.142.1 [Port] 0 [Flags] 2 [Guid] 1469189397 [EditorId] 1469189397 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-EB35I2U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [23324]  * "[IP] 192.168.11.1 [Port] 0 [Flags] 2 [Guid] 2375700993 [EditorId] 2375700993 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-EB35I2U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [15432]  * "[IP] 192.168.11.1 [Port] 0 [Flags] 2 [Guid] 1469189397 [EditorId] 1469189397 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-EB35I2U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [23324]  * "[IP] 192.168.1.38 [Port] 0 [Flags] 2 [Guid] 2375700993 [EditorId] 2375700993 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-EB35I2U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [15432]  * "[IP] 192.168.1.164 [Port] 0 [Flags] 2 [Guid] 1469189397 [EditorId] 1469189397 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-EB35I2U) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [23324] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [23324] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [15432] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15432] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 3
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 29356, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 18676, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              a9aa374e8dd248d0a396bd640e277f1c
-  Correlation Id:          3a7ed3fab4af8cc02b61d21677689354
-  External correlation Id: 8540843408930985734
+  Session Id:              7454f73c4bba468c8216fe9a55aa8204
+  Correlation Id:          0d5100bacef9a0fe4d36d5dcb2589ab9
+  External correlation Id: 5522567835458707214
   Machine Id:              hVlwsWB+6va4xC6nljGRvJdMaNA=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-DOUAA" (connect: 0.00s, validation: 0.02s, handshake: 0.41s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-DOUAA-notifications" at "2026-12-03T16:51:56.2600492Z"
-[Licensing::Module] Licensing Background thread has ended after 0.46s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-DOUAA" (connect: 0.07s, validation: 0.12s, handshake: 0.30s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-DOUAA-notifications" at "2026-12-05T20:33:33.5870742Z"
+[Licensing::Module] Licensing Background thread has ended after 0.51s
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
 [Physics::Module] Name: PhysX
@@ -112,8 +112,8 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 2486.65 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 4.46 ms.
+Refreshing native plugins compatible for Editor in 1154.30 ms, found 6 plugins.
+Preloading 1 native plugins for Editor in 2.61 ms.
 Initialize engine version: 6000.0.85f1 (ee7790f1426a)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.85f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/DOUAA/Desktop/douaa_ingenierie/The-LAst-Memory/Assets
@@ -129,7 +129,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.85f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.85f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.85f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56192
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56836
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.85f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
@@ -146,10 +146,10 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.85f1/
   Type: Assigned
   Expiration: Unlimited
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.85f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-Registered in 0.068482 seconds.
-- Loaded All Assemblies, in  3.808 seconds
+Registered in 0.048073 seconds.
+- Loaded All Assemblies, in  4.299 seconds
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 1340 ms
+Android Extension - Scanning For ADB Devices 1385 ms
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -157,37 +157,37 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.764 seconds
-Domain Reload Profiling: 7566ms
-	BeginReloadAssembly (962ms)
+- Finished resetting the current domain, in  3.268 seconds
+Domain Reload Profiling: 7553ms
+	BeginReloadAssembly (1207ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (3ms)
-	RebuildCommonClasses (119ms)
-	RebuildNativeTypeToScriptingClass (35ms)
-	initialDomainReloadingComplete (231ms)
-	LoadAllAssembliesAndSetupDomain (2453ms)
-		LoadAssemblies (965ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (154ms)
+	RebuildNativeTypeToScriptingClass (42ms)
+	initialDomainReloadingComplete (276ms)
+	LoadAllAssembliesAndSetupDomain (2604ms)
+		LoadAssemblies (1238ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (2429ms)
-			TypeCache.Refresh (2417ms)
-				TypeCache.ScanAssembly (2352ms)
-			BuildScriptInfoCaches (3ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (3766ms)
+		AnalyzeDomain (2552ms)
+			TypeCache.Refresh (2546ms)
+				TypeCache.ScanAssembly (2503ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (3269ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (2882ms)
+		SetupLoadedEditorAssemblies (3085ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (1689ms)
-			SetLoadedEditorAssemblies (12ms)
-			BeforeProcessingInitializeOnLoad (449ms)
-			ProcessInitializeOnLoadAttributes (484ms)
-			ProcessInitializeOnLoadMethodAttributes (247ms)
+			InitializePlatformSupportModulesInManaged (1727ms)
+			SetLoadedEditorAssemblies (433ms)
+			BeforeProcessingInitializeOnLoad (235ms)
+			ProcessInitializeOnLoadAttributes (433ms)
+			ProcessInitializeOnLoadMethodAttributes (258ms)
 			AfterProcessingInitializeOnLoad (0ms)
-			EditorAssembliesLoaded (1ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (0ms)
 [Licensing::Client] Successfully resolved entitlement details
@@ -207,15 +207,15 @@ Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
 Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in 12.049 seconds
-Refreshing native plugins compatible for Editor in 23.47 ms, found 6 plugins.
+- Loaded All Assemblies, in 25.684 seconds
+Refreshing native plugins compatible for Editor in 55.85 ms, found 6 plugins.
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 14.15 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 13.64 ms, found 6 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -223,818 +223,127 @@ Refreshing native plugins compatible for Editor in 14.15 ms, found 6 plugins.
 [Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
 [Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  9.983 seconds
-Domain Reload Profiling: 22005ms
-	BeginReloadAssembly (713ms)
+- Finished resetting the current domain, in 19.196 seconds
+Domain Reload Profiling: 44401ms
+	BeginReloadAssembly (579ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (17ms)
+		DisableScriptedObjects (15ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (106ms)
-	RebuildCommonClasses (124ms)
-	RebuildNativeTypeToScriptingClass (44ms)
-	initialDomainReloadingComplete (256ms)
-	LoadAllAssembliesAndSetupDomain (10879ms)
-		LoadAssemblies (7797ms)
+		CreateAndSetChildDomain (66ms)
+	RebuildCommonClasses (120ms)
+	RebuildNativeTypeToScriptingClass (46ms)
+	initialDomainReloadingComplete (315ms)
+	LoadAllAssembliesAndSetupDomain (24142ms)
+		LoadAssemblies (16096ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (3496ms)
-			TypeCache.Refresh (2879ms)
-				TypeCache.ScanAssembly (2777ms)
-			BuildScriptInfoCaches (557ms)
-			ResolveRequiredComponents (35ms)
-	FinalizeReload (9988ms)
+		AnalyzeDomain (8359ms)
+			TypeCache.Refresh (7176ms)
+				TypeCache.ScanAssembly (6909ms)
+			BuildScriptInfoCaches (1047ms)
+			ResolveRequiredComponents (81ms)
+	FinalizeReload (19198ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (8537ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (32ms)
-			SetLoadedEditorAssemblies (12ms)
-			BeforeProcessingInitializeOnLoad (711ms)
-			ProcessInitializeOnLoadAttributes (5434ms)
-			ProcessInitializeOnLoadMethodAttributes (2310ms)
-			AfterProcessingInitializeOnLoad (36ms)
-			EditorAssembliesLoaded (2ms)
+		SetupLoadedEditorAssemblies (16967ms)
+			LogAssemblyErrors (1ms)
+			InitializePlatformSupportModulesInManaged (73ms)
+			SetLoadedEditorAssemblies (34ms)
+			BeforeProcessingInitializeOnLoad (1043ms)
+			ProcessInitializeOnLoadAttributes (13025ms)
+			ProcessInitializeOnLoadMethodAttributes (2633ms)
+			AfterProcessingInitializeOnLoad (31ms)
+			EditorAssembliesLoaded (127ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (36ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
 Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Refreshing native plugins compatible for Editor in 15.33 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.34 ms.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.10 seconds
+Refreshing native plugins compatible for Editor in 21.77 ms, found 6 plugins.
+Preloading 1 native plugins for Editor in 1.34 ms.
 Unloading 74 Unused Serialized files (Serialized files now loaded: 0)
 Curl error 3: URL rejected: Malformed input to a URL function
-Unloading 11480 unused Assets / (26.7 MB). Loaded Objects now: 12178.
-Memory consumption went from 225.5 MB to 198.8 MB.
-Total: 160.644000 ms (FindLiveObjects: 70.731100 ms CreateObjectMapping: 6.359700 ms MarkObjects: 54.652900 ms  DeleteObjects: 28.896900 ms)
+Unloading 11475 unused Assets / (24.1 MB). Loaded Objects now: 12173.
+Memory consumption went from 225.5 MB to 201.4 MB.
+Total: 192.287000 ms (FindLiveObjects: 68.157200 ms CreateObjectMapping: 5.894300 ms MarkObjects: 82.584100 ms  DeleteObjects: 35.648500 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 1942324.571797 seconds.
-  path: Assets/_Project/Scripts/Level3/IdentityMirror.cs
-  artifactKey: Guid(a761f08f4879f68499cb0454df9f940e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/_Project/Scripts/Level3/IdentityMirror.cs using Guid(a761f08f4879f68499cb0454df9f940e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ed2f6e8194dbe0062283a828b4d58f82') in 0.0529494 seconds
+  Time since last request: 53510.151721 seconds.
+  path: Assets/_Project/Scripts/Puzzles/TrashBin.cs
+  artifactKey: Guid(7ce907c7a4fcff74c8cdc3da968c912f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_Project/Scripts/Puzzles/TrashBin.cs using Guid(7ce907c7a4fcff74c8cdc3da968c912f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter)Curl error 23: Failure writing output to destination, passed 293 returned 0
+ -> (artifact id: '45f0c5d23aff809f2a309471f3c048ee') in 0.6836136 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000098 seconds.
-  path: Assets/_Project/Scripts/Level3/ControlNode.cs
-  artifactKey: Guid(0120888fd17c86947b56a733da464eaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/_Project/Scripts/Level3/ControlNode.cs using Guid(0120888fd17c86947b56a733da464eaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '33e66fa95e4cec431aafb80cd42dd8d1') in 0.0033913 seconds
+  Time since last request: 0.000090 seconds.
+  path: Assets/_Project/Docs/Level2_Explication_Ligne_par_Ligne.md
+  artifactKey: Guid(b4e5956fb34927b4abf4bc887e60f3f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_Project/Docs/Level2_Explication_Ligne_par_Ligne.md using Guid(b4e5956fb34927b4abf4bc887e60f3f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '424a64aaf4aabd095a6f4bd556efaac0') in 0.0812341 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/_Project/Data/Level3/Round3_GEN-3.asset
+  artifactKey: Guid(bed96d7ba17a9df45858b80ebf2e7b79) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_Project/Data/Level3/Round3_GEN-3.asset using Guid(bed96d7ba17a9df45858b80ebf2e7b79) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6242bfab466741cd44b9b09b31040d99') in 0.1338712 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/_Project/Scripts/Level3/RoundController.cs
+  artifactKey: Guid(0556c8456a1214e46975a26fbef9bedd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_Project/Scripts/Level3/RoundController.cs using Guid(0556c8456a1214e46975a26fbef9bedd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd165a35812f4c229a9baa4321c3c9aad') in 0.037563 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/_Project/Scripts/Level3/PurgeBin.cs
-  artifactKey: Guid(db51a37735d88274192106ef177ce8f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/_Project/Scripts/Level3/PurgeBin.cs using Guid(db51a37735d88274192106ef177ce8f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6a63c46207d5ac89ccf2fe97c502dcdb') in 0.0023556 seconds
+  Time since last request: 0.000039 seconds.
+  path: Assets/_Project/Scripts/Level3/RoundController.cs
+  artifactKey: Guid(0556c8456a1214e46975a26fbef9bedd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_Project/Scripts/Level3/RoundController.cs using Guid(0556c8456a1214e46975a26fbef9bedd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '73d9580ee8559cc6d7e292c5f9e9ba34') in 0.0020583 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-GTN4-2YAV-PYUP-8DJA-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 11270449969453-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in 14.258 seconds
-Refreshing native plugins compatible for Editor in 7.35 ms, found 6 plugins.
-Native extension for Android target not found
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in 10.036 seconds
-Domain Reload Profiling: 24395ms
-	BeginReloadAssembly (6546ms)
-		ExecutionOrderSort (39ms)
-		DisableScriptedObjects (453ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (32ms)
-		CreateAndSetChildDomain (1666ms)
-	RebuildCommonClasses (134ms)
-	RebuildNativeTypeToScriptingClass (42ms)
-	initialDomainReloadingComplete (271ms)
-	LoadAllAssembliesAndSetupDomain (7366ms)
-		LoadAssemblies (4187ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (3522ms)
-			TypeCache.Refresh (369ms)
-				TypeCache.ScanAssembly (2ms)
-			BuildScriptInfoCaches (2820ms)
-			ResolveRequiredComponents (33ms)
-	FinalizeReload (10037ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (9522ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (91ms)
-			SetLoadedEditorAssemblies (22ms)
-			BeforeProcessingInitializeOnLoad (2620ms)
-			ProcessInitializeOnLoadAttributes (6007ms)
-			ProcessInitializeOnLoadMethodAttributes (765ms)
-			AfterProcessingInitializeOnLoad (11ms)
-			EditorAssembliesLoaded (5ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (25ms)
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 13.98 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.28 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11477 unused Assets / (17.7 MB). Loaded Objects now: 12185.
-Memory consumption went from 226.7 MB to 209.0 MB.
-Total: 97.600500 ms (FindLiveObjects: 8.039200 ms CreateObjectMapping: 5.410700 ms MarkObjects: 61.742000 ms  DeleteObjects: 22.404900 ms)
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/_Project/Scripts/Level3/Level3Manager.cs
+  artifactKey: Guid(3fa80b2a4f51c6a4fac185831a901b91) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_Project/Scripts/Level3/Level3Manager.cs using Guid(3fa80b2a4f51c6a4fac185831a901b91) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e17de7025cda75a9f09bdc3655c8033f') in 0.0318303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
-Prepare: number of updated asset objects reloaded= 0
 ========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-GTN4-2YAV-PYUP-8DJA-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 11270449969453-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  7.976 seconds
-Refreshing native plugins compatible for Editor in 11.66 ms, found 6 plugins.
-Assertion failed on expression: 'pred(*previous, *i)'
-Native extension for Android target not found
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in 18.349 seconds
-Domain Reload Profiling: 26372ms
-	BeginReloadAssembly (1833ms)
-		ExecutionOrderSort (1ms)
-		DisableScriptedObjects (147ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (3ms)
-		CreateAndSetChildDomain (687ms)
-	RebuildCommonClasses (136ms)
-	RebuildNativeTypeToScriptingClass (38ms)
-	initialDomainReloadingComplete (300ms)
-	LoadAllAssembliesAndSetupDomain (5682ms)
-		LoadAssemblies (3648ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (2288ms)
-			TypeCache.Refresh (196ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (1911ms)
-			ResolveRequiredComponents (62ms)
-	FinalizeReload (18382ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (16032ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (251ms)
-			SetLoadedEditorAssemblies (127ms)
-			BeforeProcessingInitializeOnLoad (1539ms)
-			ProcessInitializeOnLoadAttributes (9798ms)
-			ProcessInitializeOnLoadMethodAttributes (4230ms)
-			AfterProcessingInitializeOnLoad (57ms)
-			EditorAssembliesLoaded (30ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (152ms)
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 21.25 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.78 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11477 unused Assets / (23.1 MB). Loaded Objects now: 12190.
-Memory consumption went from 226.7 MB to 203.5 MB.
-Total: 227.783700 ms (FindLiveObjects: 36.002000 ms CreateObjectMapping: 29.074100 ms MarkObjects: 111.804100 ms  DeleteObjects: 50.895600 ms)
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/_Project/Scripts/Level3/EchoTerminal.cs
+  artifactKey: Guid(ea2820daa3cd60d4dacdb7c980a5c355) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_Project/Scripts/Level3/EchoTerminal.cs using Guid(ea2820daa3cd60d4dacdb7c980a5c355) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9eb4664271f60587a979f03e1290f020') in 0.0299373 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
-Prepare: number of updated asset objects reloaded= 0
 ========================================================================
-Received Prepare
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 40.15 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.49 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11454 unused Assets / (20.8 MB). Loaded Objects now: 12190.
-Memory consumption went from 226.8 MB to 206.0 MB.
-Total: 1712.319400 ms (FindLiveObjects: 7.386100 ms CreateObjectMapping: 6.746600 ms MarkObjects: 1664.515700 ms  DeleteObjects: 33.666500 ms)
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  artifactKey: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b67e7c7e6c74565880fe1ec001335f0a') in 0.2954445 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
 
-Prepare: number of updated asset objects reloaded= 0
 ========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-GTN4-2YAV-PYUP-8DJA-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 11270449969453-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in 21.790 seconds
-Refreshing native plugins compatible for Editor in 13.58 ms, found 6 plugins.
-Assertion failed on expression: 'pred(*previous, *i)'
-Native extension for Android target not found
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  9.880 seconds
-Domain Reload Profiling: 31704ms
-	BeginReloadAssembly (10168ms)
-		ExecutionOrderSort (3ms)
-		DisableScriptedObjects (526ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (4ms)
-		CreateAndSetChildDomain (2495ms)
-	RebuildCommonClasses (280ms)
-	RebuildNativeTypeToScriptingClass (69ms)
-	initialDomainReloadingComplete (525ms)
-	LoadAllAssembliesAndSetupDomain (10778ms)
-		LoadAssemblies (7333ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (4713ms)
-			TypeCache.Refresh (288ms)
-				TypeCache.ScanAssembly (4ms)
-			BuildScriptInfoCaches (4135ms)
-			ResolveRequiredComponents (118ms)
-	FinalizeReload (9883ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (8830ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (59ms)
-			SetLoadedEditorAssemblies (39ms)
-			BeforeProcessingInitializeOnLoad (987ms)
-			ProcessInitializeOnLoadAttributes (5631ms)
-			ProcessInitializeOnLoadMethodAttributes (2060ms)
-			AfterProcessingInitializeOnLoad (44ms)
-			EditorAssembliesLoaded (9ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (68ms)
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 19.15 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.28 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11477 unused Assets / (23.5 MB). Loaded Objects now: 12195.
-Memory consumption went from 226.8 MB to 203.3 MB.
-Total: 110.326300 ms (FindLiveObjects: 6.301100 ms CreateObjectMapping: 4.799400 ms MarkObjects: 64.436000 ms  DeleteObjects: 34.782500 ms)
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/_Project/Scripts/Level/MemoryFile.cs
+  artifactKey: Guid(0fe8cbb3aca13014e99d0719cbcaaba1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_Project/Scripts/Level/MemoryFile.cs using Guid(0fe8cbb3aca13014e99d0719cbcaaba1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cbf326fa25c1c7d23608973221405f1e') in 0.0411389 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
-Prepare: number of updated asset objects reloaded= 0
 ========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-GTN4-2YAV-PYUP-8DJA-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 11270449969453-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in 22.199 seconds
-Refreshing native plugins compatible for Editor in 52.02 ms, found 6 plugins.
-Assertion failed on expression: 'pred(*previous, *i)'
-Native extension for Android target not found
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in 23.894 seconds
-Domain Reload Profiling: 46186ms
-	BeginReloadAssembly (1649ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (78ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (3ms)
-		CreateAndSetChildDomain (747ms)
-	RebuildCommonClasses (215ms)
-	RebuildNativeTypeToScriptingClass (80ms)
-	initialDomainReloadingComplete (404ms)
-	LoadAllAssembliesAndSetupDomain (19940ms)
-		LoadAssemblies (12175ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (8036ms)
-			TypeCache.Refresh (683ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (6679ms)
-			ResolveRequiredComponents (168ms)
-	FinalizeReload (23898ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (21418ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (208ms)
-			SetLoadedEditorAssemblies (55ms)
-			BeforeProcessingInitializeOnLoad (1653ms)
-			ProcessInitializeOnLoadAttributes (14154ms)
-			ProcessInitializeOnLoadMethodAttributes (5244ms)
-			AfterProcessingInitializeOnLoad (83ms)
-			EditorAssembliesLoaded (22ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (184ms)
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 138.84 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.42 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11477 unused Assets / (20.5 MB). Loaded Objects now: 12200.
-Memory consumption went from 226.8 MB to 206.3 MB.
-Total: 259.937300 ms (FindLiveObjects: 20.297900 ms CreateObjectMapping: 15.417200 ms MarkObjects: 173.449200 ms  DeleteObjects: 50.765000 ms)
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/_Project/Data/Level3
+  artifactKey: Guid(25bb02a642cffb6418b864f6e86a5c3b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_Project/Data/Level3 using Guid(25bb02a642cffb6418b864f6e86a5c3b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '95853e66911bd72f83080eb7718f08c5') in 0.0273012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-GTN4-2YAV-PYUP-8DJA-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 11270449969453-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in 15.454 seconds
-Refreshing native plugins compatible for Editor in 17.78 ms, found 6 plugins.
-Assertion failed on expression: 'pred(*previous, *i)'
-Native extension for Android target not found
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-Mono: successfully reloaded assembly
-<b><color=#cc7a00>MCP-FOR-UNITY</color></b>: Could not find AssetPathUtility script in AssetDatabase
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-MCPForUnity.Editor.Helpers.McpLog:Warn (string) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs:45)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetMcpPackageRootPath () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:122)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetPackageJson () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:156)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetPackageVersion () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:618)
-MCPForUnity.Editor.Services.Transport.Transports.StdioBridgeHost:Start () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs:403)
-MCPForUnity.Editor.Services.Transport.Transports.StdioBridgeHost:StartAutoConnect () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs:120)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioTransportClient.cs:57)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10> (MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10&)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient:StartAsync ()
-MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:74)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12> (MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12&)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartCoreAsync (MCPForUnity.Editor.Services.Transport.TransportMode)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartAsync (MCPForUnity.Editor.Services.Transport.TransportMode) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:64)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:166)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder:Start<MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6> (MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6&)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:ResumeStdioWithRetriesAsync ()
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:OnAfterAssemblyReload () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:122)
-UnityEditor.AssemblyReloadEvents:OnAfterAssemblyReload ()
-
-(Filename: C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs Line: 45)
-
-<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: StdioBridgeHost started on port 6401. (OS=WindowsEditor, server=unknown)
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-MCPForUnity.Editor.Helpers.McpLog:Info (string,bool) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs:40)
-MCPForUnity.Editor.Services.Transport.Transports.StdioBridgeHost:Start () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs:404)
-MCPForUnity.Editor.Services.Transport.Transports.StdioBridgeHost:StartAutoConnect () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs:120)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioTransportClient.cs:57)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10> (MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10&)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient:StartAsync ()
-MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:74)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12> (MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12&)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartCoreAsync (MCPForUnity.Editor.Services.Transport.TransportMode)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartAsync (MCPForUnity.Editor.Services.Transport.TransportMode) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:64)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:166)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder:Start<MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6> (MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6&)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:ResumeStdioWithRetriesAsync ()
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:OnAfterAssemblyReload () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:122)
-UnityEditor.AssemblyReloadEvents:OnAfterAssemblyReload ()
-
-(Filename: C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs Line: 40)
-
-<b><color=#cc7a00>MCP-FOR-UNITY</color></b>: Could not find AssetPathUtility script in AssetDatabase
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-MCPForUnity.Editor.Helpers.McpLog:Warn (string) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs:45)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetMcpPackageRootPath () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:122)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetPackageJson () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:156)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetPackageVersion () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:618)
-MCPForUnity.Editor.Helpers.TelemetryHelper:RecordBridgeStartup () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/TelemetryHelper.cs:143)
-MCPForUnity.Editor.Services.Transport.Transports.StdioBridgeHost:StartAutoConnect () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs:123)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioTransportClient.cs:57)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10> (MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10&)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient:StartAsync ()
-MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:74)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12> (MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12&)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartCoreAsync (MCPForUnity.Editor.Services.Transport.TransportMode)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartAsync (MCPForUnity.Editor.Services.Transport.TransportMode) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:64)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:166)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder:Start<MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6> (MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6&)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:ResumeStdioWithRetriesAsync ()
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:OnAfterAssemblyReload () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:122)
-UnityEditor.AssemblyReloadEvents:OnAfterAssemblyReload ()
-
-(Filename: C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs Line: 45)
-
-- Finished resetting the current domain, in 14.019 seconds
-Domain Reload Profiling: 29475ms
-	BeginReloadAssembly (5573ms)
-		ExecutionOrderSort (1ms)
-		DisableScriptedObjects (252ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (18ms)
-		CreateAndSetChildDomain (2543ms)
-	RebuildCommonClasses (971ms)
-	RebuildNativeTypeToScriptingClass (132ms)
-	initialDomainReloadingComplete (845ms)
-	LoadAllAssembliesAndSetupDomain (7931ms)
-		LoadAssemblies (6219ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (3141ms)
-			TypeCache.Refresh (169ms)
-				TypeCache.ScanAssembly (2ms)
-			BuildScriptInfoCaches (2828ms)
-			ResolveRequiredComponents (49ms)
-	FinalizeReload (14024ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (12390ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (46ms)
-			SetLoadedEditorAssemblies (25ms)
-			BeforeProcessingInitializeOnLoad (2320ms)
-			ProcessInitializeOnLoadAttributes (7989ms)
-			ProcessInitializeOnLoadMethodAttributes (1948ms)
-			AfterProcessingInitializeOnLoad (45ms)
-			EditorAssembliesLoaded (18ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (325ms)
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 17.35 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.28 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11477 unused Assets / (21.1 MB). Loaded Objects now: 12205.
-Memory consumption went from 226.9 MB to 205.8 MB.
-Total: 127.874400 ms (FindLiveObjects: 17.878000 ms CreateObjectMapping: 7.539800 ms MarkObjects: 69.236600 ms  DeleteObjects: 33.213500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-GTN4-2YAV-PYUP-8DJA-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 11270449969453-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in 13.955 seconds
-Refreshing native plugins compatible for Editor in 17.24 ms, found 6 plugins.
-Assertion failed on expression: 'pred(*previous, *i)'
-Native extension for Android target not found
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-Mono: successfully reloaded assembly
-Refreshing native plugins compatible for Editor in 46.61 ms, found 6 plugins.
-<b><color=#cc7a00>MCP-FOR-UNITY</color></b>: Port 6401 not released yet after reload; retrying same port.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-MCPForUnity.Editor.Helpers.McpLog:Warn (string) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs:45)
-MCPForUnity.Editor.Services.Transport.Transports.StdioBridgeHost:Start () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs:369)
-MCPForUnity.Editor.Services.Transport.Transports.StdioBridgeHost:StartAutoConnect () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs:120)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioTransportClient.cs:57)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10> (MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10&)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient:StartAsync ()
-MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:74)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12> (MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12&)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartCoreAsync (MCPForUnity.Editor.Services.Transport.TransportMode)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartAsync (MCPForUnity.Editor.Services.Transport.TransportMode) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:64)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:166)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder:Start<MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6> (MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6&)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:ResumeStdioWithRetriesAsync ()
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:OnAfterAssemblyReload () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:122)
-UnityEditor.AssemblyReloadEvents:OnAfterAssemblyReload ()
-
-(Filename: C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs Line: 45)
-
-<b><color=#cc7a00>MCP-FOR-UNITY</color></b>: Could not find AssetPathUtility script in AssetDatabase
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-MCPForUnity.Editor.Helpers.McpLog:Warn (string) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs:45)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetMcpPackageRootPath () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:122)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetPackageJson () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:156)
-MCPForUnity.Editor.Helpers.AssetPathUtility:GetPackageVersion () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/AssetPathUtility.cs:618)
-MCPForUnity.Editor.Helpers.TelemetryHelper:RecordBridgeStartup () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/TelemetryHelper.cs:143)
-MCPForUnity.Editor.Services.Transport.Transports.StdioBridgeHost:StartAutoConnect () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioBridgeHost.cs:123)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/Transports/StdioTransportClient.cs:57)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10> (MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient/<StartAsync>d__10&)
-MCPForUnity.Editor.Services.Transport.Transports.StdioTransportClient:StartAsync ()
-MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:74)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12> (MCPForUnity.Editor.Services.Transport.TransportManager/<StartCoreAsync>d__12&)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartCoreAsync (MCPForUnity.Editor.Services.Transport.TransportMode)
-MCPForUnity.Editor.Services.Transport.TransportManager:StartAsync (MCPForUnity.Editor.Services.Transport.TransportMode) (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/Transport/TransportManager.cs:64)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6:MoveNext () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:166)
-System.Runtime.CompilerServices.AsyncTaskMethodBuilder:Start<MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6> (MCPForUnity.Editor.Services.StdioBridgeReloadHandler/<ResumeStdioWithRetriesAsync>d__6&)
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:ResumeStdioWithRetriesAsync ()
-MCPForUnity.Editor.Services.StdioBridgeReloadHandler:OnAfterAssemblyReload () (at C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Services/StdioBridgeReloadHandler.cs:122)
-UnityEditor.AssemblyReloadEvents:OnAfterAssemblyReload ()
-
-(Filename: C:/Users/DOUAA/Downloads/unity-mcp-beta/unity-mcp-beta/MCPForUnity/Editor/Helpers/McpLog.cs Line: 45)
-
-- Finished resetting the current domain, in 17.780 seconds
-Domain Reload Profiling: 31771ms
-	BeginReloadAssembly (3810ms)
-		ExecutionOrderSort (1ms)
-		DisableScriptedObjects (129ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (13ms)
-		CreateAndSetChildDomain (2314ms)
-	RebuildCommonClasses (353ms)
-	RebuildNativeTypeToScriptingClass (77ms)
-	initialDomainReloadingComplete (1547ms)
-	LoadAllAssembliesAndSetupDomain (8203ms)
-		LoadAssemblies (6502ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (2243ms)
-			TypeCache.Refresh (237ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (1781ms)
-			ResolveRequiredComponents (89ms)
-	FinalizeReload (17782ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (16416ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (86ms)
-			SetLoadedEditorAssemblies (49ms)
-			BeforeProcessingInitializeOnLoad (2100ms)
-			ProcessInitializeOnLoadAttributes (11531ms)
-			ProcessInitializeOnLoadMethodAttributes (2555ms)
-			AfterProcessingInitializeOnLoad (68ms)
-			EditorAssembliesLoaded (27ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (128ms)
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 27.58 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.64 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11477 unused Assets / (20.5 MB). Loaded Objects now: 12210.
-Memory consumption went from 226.9 MB to 206.4 MB.
-Total: 884.014500 ms (FindLiveObjects: 338.354000 ms CreateObjectMapping: 44.667700 ms MarkObjects: 416.362400 ms  DeleteObjects: 84.622000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 88.63 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 12.16 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11454 unused Assets / (18.4 MB). Loaded Objects now: 12210.
-Memory consumption went from 226.9 MB to 208.5 MB.
-Total: 1865.133900 ms (FindLiveObjects: 14.627700 ms CreateObjectMapping: 17.702900 ms MarkObjects: 1701.209000 ms  DeleteObjects: 131.584900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-GTN4-2YAV-PYUP-8DJA-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 11270449969453-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in 18.502 seconds
-Refreshing native plugins compatible for Editor in 20.85 ms, found 6 plugins.
-Assertion failed on expression: 'pred(*previous, *i)'
-Native extension for Android target not found
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in 14.058 seconds
-Domain Reload Profiling: 32645ms
-	BeginReloadAssembly (6403ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (209ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (9ms)
-		CreateAndSetChildDomain (2454ms)
-	RebuildCommonClasses (232ms)
-	RebuildNativeTypeToScriptingClass (71ms)
-	initialDomainReloadingComplete (498ms)
-	LoadAllAssembliesAndSetupDomain (11381ms)
-		LoadAssemblies (8695ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (5118ms)
-			TypeCache.Refresh (436ms)
-				TypeCache.ScanAssembly (5ms)
-			BuildScriptInfoCaches (4470ms)
-			ResolveRequiredComponents (63ms)
-	FinalizeReload (14060ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (13014ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (52ms)
-			SetLoadedEditorAssemblies (48ms)
-			BeforeProcessingInitializeOnLoad (2682ms)
-			ProcessInitializeOnLoadAttributes (7234ms)
-			ProcessInitializeOnLoadMethodAttributes (2933ms)
-			AfterProcessingInitializeOnLoad (51ms)
-			EditorAssembliesLoaded (14ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (121ms)
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 30.41 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.43 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11477 unused Assets / (22.6 MB). Loaded Objects now: 12215.
-Memory consumption went from 227.0 MB to 204.3 MB.
-Total: 122.644100 ms (FindLiveObjects: 5.968600 ms CreateObjectMapping: 11.318800 ms MarkObjects: 69.218000 ms  DeleteObjects: 36.125800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-GTN4-2YAV-PYUP-8DJA-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 11270449969453-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in 11.039 seconds
-Refreshing native plugins compatible for Editor in 16.15 ms, found 6 plugins.
-Assertion failed on expression: 'pred(*previous, *i)'
-Native extension for Android target not found
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  5.486 seconds
-Domain Reload Profiling: 16569ms
-	BeginReloadAssembly (2622ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (128ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (5ms)
-		CreateAndSetChildDomain (1106ms)
-	RebuildCommonClasses (184ms)
-	RebuildNativeTypeToScriptingClass (79ms)
-	initialDomainReloadingComplete (290ms)
-	LoadAllAssembliesAndSetupDomain (7905ms)
-		LoadAssemblies (4661ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (3909ms)
-			TypeCache.Refresh (248ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (3254ms)
-			ResolveRequiredComponents (55ms)
-	FinalizeReload (5489ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (4703ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (41ms)
-			SetLoadedEditorAssemblies (19ms)
-			BeforeProcessingInitializeOnLoad (587ms)
-			ProcessInitializeOnLoadAttributes (3025ms)
-			ProcessInitializeOnLoadMethodAttributes (1008ms)
-			AfterProcessingInitializeOnLoad (20ms)
-			EditorAssembliesLoaded (4ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (46ms)
-Shader Hidden/ProbeVolume/VoxelizeScene is not supported: GPU does not support conservative rasterization
-Refreshing native plugins compatible for Editor in 9.59 ms, found 6 plugins.
-Preloading 1 native plugins for Editor in 0.18 ms.
-Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 11477 unused Assets / (22.6 MB). Loaded Objects now: 12220.
-Memory consumption went from 227.0 MB to 204.5 MB.
-Total: 74.103600 ms (FindLiveObjects: 4.210600 ms CreateObjectMapping: 6.183100 ms MarkObjects: 43.509500 ms  DeleteObjects: 20.197000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
