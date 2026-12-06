@@ -1,30 +1,29 @@
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
-// Un générateur : il attend que Nova marche sur la bonne dalle
 public class Generateur : MonoBehaviour
 {
-    public string[] reponseEcho;    // ce que dit ECHO au PC pour ce générateur
-    public string[] texteErreur;    // ce qui est dit si on se trompe
-    public Light2D lumiere;         // la lumière du générateur
-    public GameObject dalles;       // les 3 dalles de ce générateur
-    public Generateur suivant;      // le générateur d'après (vide pour GEN-3)
-    public Bouclier bouclier;       // pour GEN-3 : le bouclier à ouvrir
+    public string[] reponseEcho;    
+    public string[] texteErreur;    
+    public Light2D lumiere;         
+    public GameObject dalles;       
+    public Generateur suivant;      
+    public Bouclier bouclier;       
     public PcEcho pc;
     public DialogueBox dialogue;
     public GameHUD hud;
 
-    public void Commencer()             // c'est le tour de ce générateur
+    public void Commencer()             
     {
         lumiere.color = Color.yellow;
         dalles.SetActive(true);
-        pc.reponseEcho = reponseEcho;   // ECHO parle de ce générateur
+        pc.reponseEcho = reponseEcho;   
     }
 
-    public void Repondre(bool bonneReponse)   // appelée par une dalle
+    public void Repondre(bool bonneReponse)   
     {
         if (bonneReponse)
         {
-            lumiere.color = Color.cyan;     // activé
+            lumiere.color = Color.cyan;     
             dalles.SetActive(false);
             hud.AddClue();
             if (suivant != null) suivant.Commencer();
@@ -32,9 +31,9 @@ public class Generateur : MonoBehaviour
         }
         else
         {
-            lumiere.color = Color.red;      // surcharge
+            lumiere.color = Color.red;      
             dialogue.Show(texteErreur);
-            Invoke("Commencer", 0.5f);      // on recommence après le dialogue
+            Invoke("Commencer", 0.5f);      
         }
     }
 }

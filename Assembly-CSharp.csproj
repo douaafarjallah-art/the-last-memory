@@ -65,6 +65,7 @@
   <ItemGroup>
     <Compile Include="Assets\_Project\Scripts\Level\Virus.cs" />
     <Compile Include="Assets\_Project\Scripts\Player\PlayerFeet.cs" />
+    <Compile Include="Assets\_Project\Scripts\menu.cs" />
     <Compile Include="Assets\_Project\Scripts\Puzzles\FallingTile.cs" />
     <Compile Include="Assets\_Project\Scripts\Level3\Dalle.cs" />
     <Compile Include="Assets\_Project\Scripts\Level\ZoneTitle.cs" />

@@ -1,11 +1,10 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// L'écran de fin avec les boutons Rejouer et Quitter
 public class EcranFin : MonoBehaviour
 {
-    public GameObject ecranNoir;    // l'image noire
-    public GameObject ecranFin;     // le titre, le message et les boutons
+    public GameObject ecranNoir;    
+    public GameObject ecranFin;     
     public PlayerMovement joueur;
 
     void Start()
@@ -14,7 +13,7 @@ public class EcranFin : MonoBehaviour
         ecranFin.SetActive(false);
     }
 
-    // appelée par le bouclier à la fin du dialogue
+    
     public void Afficher()
     {
         joueur.canMove = false;
@@ -22,15 +21,18 @@ public class EcranFin : MonoBehaviour
         ecranFin.SetActive(true);
     }
 
-    // bouton REJOUER
     public void Rejouer()
     {
-        SceneManager.LoadScene("Level3_FinalTruth");
+        SceneManager.LoadScene("menu");
     }
 
-    // bouton QUITTER
+   
     public void Quitter()
     {
-        Application.Quit();
+        #if UNITY_EDITOR
+            UnityEditor.EditorApplication.isPlaying = false;
+        #else
+            Application.Quit();
+        #endif
     }
 }
